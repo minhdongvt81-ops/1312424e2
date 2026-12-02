@@ -1,0 +1,6 @@
+{
+  "name": "ThinkBridge - Trợ lý AI Học tập Có trách nhiệm",
+  "description": "Nền tảng trợ lý học tập sư phạm phân cấp gợi ý và dashboard giáo viên theo dõi mức độ phụ thuộc AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
